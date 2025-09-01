@@ -1,6 +1,7 @@
-# Understanding AI Agents: The Future of Autonomous Digital Assistants
+# Understanding AI Agents
 
-In today's rapidly evolving digital landscape, AI agents are emerging as powerful tools that can transform how we interact with technology and accomplish complex tasks. These intelligent systems represent a significant leap forward from traditional software applications, offering unprecedented levels of autonomy and capability.
+AI Agents are getting a lot of hype these days, but there isn't a consistent definition of what an agent is. Here is my attempt to provide a clear definition, and identify the key characteristics of a **good** agent.
+
 
 ## What Are AI Agents?
 
