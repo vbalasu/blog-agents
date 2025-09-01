@@ -1,3 +1,5 @@
+<img src="media/ai-agent.png"/>
+
 # Understanding AI Agents
 
 AI Agents are getting a lot of hype these days, but there isn't a consistent definition of what an agent is. Here is my attempt to provide a clear definition, and identify the key characteristics of a **good** agent.
